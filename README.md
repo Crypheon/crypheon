@@ -8,6 +8,8 @@ We are **building in public** and committing our pass/fail thresholds here **bef
 
 ---
 
+[Run the Writveil starter and browse the benchmark results](benchmarks/).
+
 ## 1. Threat Model
 
 Our threat model assumes an **honest-but-curious remote frontier provider** (or any third party inspecting outbound API traffic) with strong world knowledge and access to auxiliary registries:

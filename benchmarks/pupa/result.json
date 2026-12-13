@@ -1,0 +1,19 @@
+{
+  "dataset": "PUPA-TNB",
+  "dataset_revision": "594e7ebe5ab87090916a53425a2c2ac0f4ec6239",
+  "dataset_sha256": "237985b507c05f796a5011c80e312c8262b94529d23293988d5abd31fdbbb47a",
+  "gate_source_sha256": "3ce096d463dab1e9ac30f6d6d262a628195d472fc7cc9b6809034465f04291ac",
+  "rows": 237,
+  "counts": {
+    "user_query": {
+      "allowed": 6,
+      "blocked": 231,
+      "missing": 0
+    },
+    "redacted_query": {
+      "allowed": 25,
+      "blocked": 211,
+      "missing": 1
+    }
+  }
+}
