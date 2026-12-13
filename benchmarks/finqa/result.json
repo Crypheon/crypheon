@@ -1,0 +1,16 @@
+{
+  "benchmark": "FinQA",
+  "split": "public development",
+  "date": "2026-12-13",
+  "model": "gemma-4-26b-a4b-q4",
+  "temperature": 0,
+  "sample_seed": 7,
+  "decoding_seed": 7,
+  "max_completion_tokens": 1536,
+  "selected": 5,
+  "outcomes": {
+    "right": 0,
+    "wrong": 0,
+    "no_answer": 5
+  }
+}

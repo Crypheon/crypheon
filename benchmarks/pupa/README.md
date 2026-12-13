@@ -11,6 +11,8 @@ We replayed all 237 rows of PUPA-TNB. Crypheon's filter for method questions saw
 
 The filter can block copied wording even when that wording is harmless. It rejected most published redactions as well as most original requests. A decision to allow a message tells us only that it passed these checks. This replay used no model calls and measured neither the helper’s answer quality nor how much private information it could infer. The PAPILLON paper reports those authors’ own pipeline evaluation. [PAPILLON paper](https://aclanthology.org/2025.naacl-long.173/)
 
+The PAPILLON paper evaluated its full Llama 3.1 8B and GPT-4o-mini pipeline on PUPA-TNB. Table 4 reports quality at 85.5/100 and leakage at 7.5/100. Crypheon’s replay measures a filter decision on each outgoing message. [PAPILLON, Table 4](https://aclanthology.org/2025.naacl-long.173.pdf)
+
 ## Reproduce the counts
 
 Use Python 3.12 and an installation of the Crypheon gate version identified below. This package contains the replay script and aggregate results. The gate implementation is a separate dependency, so readers without access to it can inspect the protocol and the counts but cannot independently run the same check.
