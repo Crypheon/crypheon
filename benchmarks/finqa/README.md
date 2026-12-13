@@ -1,5 +1,7 @@
 # FinQA finance check
 
+Zhiyu Chen and coauthors created FinQA. They publish its dataset under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and their software under [MIT](../licenses/FinQA-software-MIT.txt). Crypheon’s [Apache-2.0](../../LICENSE) replay reads a copy of the development file you supply. [Dataset terms](https://finqasite.github.io/about.html) · [Source credits](../THIRD_PARTY.md#finqa)
+
 This five-question check uses the public **development** split of FinQA. It asks a single Gemma 4 26B-A4B model to read the financial report and answer directly. Each document is provided in full. There is no outside helper. [FinQA paper](https://aclanthology.org/2021.emnlp-main.300/)
 
 ## Measured run

@@ -1,5 +1,9 @@
 # Crypheon's outgoing-message check on PUPA
 
+Siyan Li and coauthors created PUPA. Columbia NLP lists the dataset under [MIT](https://huggingface.co/datasets/Columbia-NLP/PUPA). Crypheon’s [Apache-2.0](../../LICENSE) replay reads a CSV you supply. [PAPILLON software licence](../licenses/PAPILLON-MIT.txt) · [Source credits](../THIRD_PARTY.md#pupa-tnb)
+
+These results use PUPA-TNB, based on *Trust No Bot* annotations of [WildChat](https://huggingface.co/datasets/allenai/WildChat-1M), a database available under the [ODC Attribution License 1.0](https://opendatacommons.org/licenses/by/1-0/).
+
 For the complete PUPA benchmark and PAPILLON model pipeline, use the [authors’ repository](https://github.com/Columbia-NLP-Lab/PAPILLON).
 
 | Candidate message | Blocked | Allowed | No message |

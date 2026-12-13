@@ -1,5 +1,7 @@
 # Writveil print desk
 
+Crypheon created this starter. Its generator, grader, instructions and sample run record use [Apache-2.0](../../LICENSE).
+
 How many labels does a print desk need for its confirmed workshops? The model gets a booking sheet and a packing guide. Each seed changes the figures.
 
 This public practice benchmark tests one kind of file-based work. Its score applies to the print-desk cases. The full Writveil build contains 1,086 tasks and has a separate evaluation.

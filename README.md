@@ -88,4 +88,6 @@ Thresholds are never edited after a run. Pilot runs are never reused in reported
 
 ## Licence
 
-Apache-2.0 (see [LICENSE](LICENSE)). Synthetic benchmark dev splits will be published under CC BY 4.0.
+Crypheon’s original code, documentation and run records in this repository use [Apache-2.0](LICENSE). Crypheon plans to publish its own synthetic benchmark development splits under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+FinQA and PUPA are independent benchmarks. Their authors distribute the datasets separately under their own terms. [Benchmark credits and licences](benchmarks/THIRD_PARTY.md)

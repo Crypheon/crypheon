@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Verify the FinQA sample offline or replay five requests to a loopback model server."""
 
 import argparse

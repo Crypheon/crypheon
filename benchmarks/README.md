@@ -1,13 +1,17 @@
-# Crypheon benchmarks
+# Benchmarks and replays
+
+Crypheon created Writveil and the finance pilot. For FinQA and PUPA, we publish our own replay scripts and aggregate measurements. Download the source data from the authors using the links in each guide. [Credits and licences](THIRD_PARTY.md)
 
 | Benchmark | What you can do |
 |---|---|
 | [Writveil](writveil/) | Generate print orders from a seed, give them to a local model and grade its answers. |
 | [Finance pilot](#finance-pilot) | Compare four ways of solving the same 40 finance tasks. |
-| [PUPA](pupa/) | Inspect which original and rewritten messages Crypheon’s outgoing filter blocked. |
+| [PUPA](pupa/) | Compare how often Crypheon blocked original requests and rewrites. |
 | [FinQA](finqa/) | Check a local model’s arithmetic on public financial reports. |
 
 ## Finance pilot
+
+The pilot design and results below are Crypheon’s work, covered by [Apache-2.0](../LICENSE).
 
 We gave Gemma 4 12B the same 40 synthetic finance tasks in each setting. All four used the same local model, quantization and 8,000-token allowance per step. In the two helper settings, the local model could consult Gemma 4 26B through a filter. Each task ran once per setting.
 

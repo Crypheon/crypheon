@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Replay the two published PUPA-TNB inputs against an installed Crypheon gate."""
 
 import argparse

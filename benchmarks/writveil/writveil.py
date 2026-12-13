@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Run the public Writveil print-desk practice benchmark. Requires Python 3.8+."""
 
 import argparse
