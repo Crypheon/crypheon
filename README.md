@@ -8,7 +8,7 @@ We are **building in public** and committing our pass/fail thresholds here **bef
 
 ---
 
-[Run the Writveil starter and browse the benchmark results](benchmarks/).
+[Benchmark directory and Writveil starter](benchmarks/) · [Finance pilot research note](research/finance-pilot.md)
 
 ## 1. Threat Model
 

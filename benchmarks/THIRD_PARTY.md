@@ -1,6 +1,8 @@
 # Benchmark credits and licences
 
-Crypheon’s Writveil starter, finance pilot notes, replay scripts and run records use [Apache-2.0](../LICENSE). The external datasets, upstream evaluation programs and model weights are separate downloads. Each original publisher sets the terms for its own material.
+Crypheon’s Writveil starter, replay scripts and run records use [Apache-2.0](../LICENSE). The external datasets, upstream evaluation programs and model weights are separate downloads. Each original publisher sets the terms for its own material.
+
+The directory links to [PrivacyLens by SALT Lab](https://salt-nlp.github.io/PrivacyLens/), [DocFinQA by Kensho](https://huggingface.co/datasets/kensho/DocFinQA) and [GDPval by OpenAI](https://openai.com/index/gdpval/). No data or code from those projects is included here.
 
 ## FinQA
 
